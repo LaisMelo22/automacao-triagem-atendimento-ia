@@ -21,7 +21,6 @@ graph LR
     B --> C[API de LLM: Análise e Personalização]
     C --> D[API Gmail: Disparo de E-mail Detalhado]
 
-### Fluxo 2: Agente Conversacional com Memória Contextual (n8n + Groq API)
 graph LR
     A[Entrada do Usuário: Chat / Webhook] --> B[n8n: AI Agent Node]
     B <--> C[Memória de Contexto: Window Buffer]
