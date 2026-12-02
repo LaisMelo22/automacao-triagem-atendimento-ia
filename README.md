@@ -15,17 +15,8 @@ Em fluxos comerciais tradicionais, o tempo entre o primeiro contato do cliente (
 O projeto foi dividido em dois fluxos principais orquestrados no **n8n**, utilizando comunicação assíncrona via Webhooks e requisições HTTP (JSON):
 
 ### Fluxo 1: Qualificação Automatizada via Formulário e E-mail
-
 ```mermaid
 graph LR
     A[Cliente preenche Google Forms] -->|Trigger / Webhook| B[n8n: Captura e Validação JSON]
     B --> C[API de LLM: Análise e Personalização]
     C --> D[API Gmail: Disparo de E-mail Detalhado]
-
-### Fluxo 2: Agente Conversacional com Memória Contextual (n8n + Groq API)
-
-graph LR
-    A[Entrada do Usuário: Chat / Webhook] --> B[n8n: AI Agent Node]
-    B <--> C[Memória de Contexto: Window Buffer]
-    B <--> D[LLM: Groq API]
-    B --> E[Resposta Personalizada / Integração WhatsApp]
